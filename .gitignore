@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.tmp-*
+.env
+.env.local
+tests/fixtures/reais/
+
+# Local de cada máquina
+.claude/
